@@ -1,0 +1,178 @@
+[
+  {
+    "name": "Glycomet 500mg Tablet 20's",
+    "composition": "Metformin",
+    "brand": "Glycomet",
+    "product_pack": "20 tablets",
+    "final_price": "Rs. 38.7",
+    "mrp": "Rs. 45.0",
+    "stock": "In Stock",
+    "manufacturer": "USV Ltd",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Glycomet"
+  },
+  {
+    "name": "Glycomet 1gm Tablet 10's",
+    "composition": "Metformin",
+    "brand": "Glycomet",
+    "product_pack": "10 tablets",
+    "final_price": "Rs. 41.2",
+    "mrp": "Rs. 52.0",
+    "stock": "In Stock",
+    "manufacturer": "USV Ltd",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Glycomet-1000"
+  },
+  {
+    "name": "Basalog 100IU/ml Injection",
+    "composition": "Insulin Glargine",
+    "brand": "Basalog",
+    "product_pack": "3ml vial",
+    "final_price": "Rs. 612.0",
+    "mrp": "Rs. 720.0",
+    "stock": "In Stock",
+    "manufacturer": "Biocon",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Basalog"
+  },
+  {
+    "name": "NovoMix 30 FlexPen",
+    "composition": "Insulin Aspart",
+    "brand": "NovoMix",
+    "product_pack": "3ml pen",
+    "final_price": "Rs. 745.0",
+    "mrp": "Rs. 820.0",
+    "stock": "In Stock",
+    "manufacturer": "Novo Nordisk",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=NovoMix"
+  },
+  {
+    "name": "Thyronorm 25mcg Tablet 120's",
+    "composition": "Levothyroxine",
+    "brand": "Thyronorm",
+    "product_pack": "120 tablets",
+    "final_price": "Rs. 178.0",
+    "mrp": "Rs. 198.0",
+    "stock": "In Stock",
+    "manufacturer": "Abbott",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Thyronorm 25"
+  },
+  {
+    "name": "Thyronorm 50mcg Tablet 120's",
+    "composition": "Levothyroxine",
+    "brand": "Thyronorm",
+    "product_pack": "120 tablets",
+    "final_price": "Rs. 141.5",
+    "mrp": "Rs. 188.0",
+    "stock": "In Stock",
+    "manufacturer": "Abbott",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Thyronorm 50"
+  },
+  {
+    "name": "Thyronorm 100mcg Tablet 120's",
+    "composition": "Levothyroxine",
+    "brand": "Thyronorm",
+    "product_pack": "120 tablets",
+    "final_price": "Rs. 168.0",
+    "mrp": "Rs. 205.0",
+    "stock": "In Stock",
+    "manufacturer": "Abbott",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Thyronorm 100"
+  },
+  {
+    "name": "Amlong 5mg Tablet 10's",
+    "composition": "Amlodipine",
+    "brand": "Amlong",
+    "product_pack": "10 tablets",
+    "final_price": "Rs. 32.0",
+    "mrp": "Rs. 40.0",
+    "stock": "In Stock",
+    "manufacturer": "Micro Labs",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Amlong"
+  },
+  {
+    "name": "Atorva 10mg Tablet 15's",
+    "composition": "Atorvastatin",
+    "brand": "Atorva",
+    "product_pack": "15 tablets",
+    "final_price": "Rs. 48.2",
+    "mrp": "Rs. 60.0",
+    "stock": "In Stock",
+    "manufacturer": "Zydus",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Atorva 10"
+  },
+  {
+    "name": "Atorva 20mg Tablet 15's",
+    "composition": "Atorvastatin",
+    "brand": "Atorva",
+    "product_pack": "15 tablets",
+    "final_price": "Rs. 79.5",
+    "mrp": "Rs. 99.0",
+    "stock": "Out of Stock",
+    "manufacturer": "Zydus",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Atorva 20"
+  },
+  {
+    "name": "Telma 40mg Tablet 15's",
+    "composition": "Telmisartan",
+    "brand": "Telma",
+    "product_pack": "15 tablets",
+    "final_price": "Rs. 72.0",
+    "mrp": "Rs. 90.0",
+    "stock": "In Stock",
+    "manufacturer": "Glenmark",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Telma 40"
+  },
+  {
+    "name": "Telma 80mg Tablet 15's",
+    "composition": "Telmisartan",
+    "brand": "Telma",
+    "product_pack": "15 tablets",
+    "final_price": "Rs. 95.0",
+    "mrp": "Rs. 120.0",
+    "stock": "In Stock",
+    "manufacturer": "Glenmark",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Telma 80"
+  },
+  {
+    "name": "Azithral 500mg Tablet 3's",
+    "composition": "Azithromycin",
+    "brand": "Azithral",
+    "product_pack": "3 tablets",
+    "final_price": "Rs. 71.5",
+    "mrp": "Rs. 79.5",
+    "stock": "In Stock",
+    "manufacturer": "Alembic",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Azithral"
+  },
+  {
+    "name": "Mox 500mg Capsule 15's",
+    "composition": "Amoxicillin",
+    "brand": "Mox",
+    "product_pack": "15 capsules",
+    "final_price": "Rs. 82.0",
+    "mrp": "Rs. 95.0",
+    "stock": "In Stock",
+    "manufacturer": "Ranbaxy",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Mox 500"
+  },
+  {
+    "name": "Augmentin 625 Duo Tablet 10's",
+    "composition": "Amoxicillin + Clavulanic Acid",
+    "brand": "Augmentin",
+    "product_pack": "10 tablets",
+    "final_price": "Rs. 198.0",
+    "mrp": "Rs. 230.0",
+    "stock": "In Stock",
+    "manufacturer": "GSK",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Augmentin 625"
+  },
+  {
+    "name": "Volini Pain Relief Spray 60gm",
+    "composition": null,
+    "brand": "Volini",
+    "product_pack": "60gm",
+    "final_price": "Rs. 245.0",
+    "mrp": "Rs. 280.0",
+    "stock": "In Stock",
+    "manufacturer": "Sun Pharma",
+    "url": "https://www.netmeds.com/catalogsearch/result?q=Volini"
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "productName": "Glycomet 500mg Tablet 20's",
+    "generic_name": "Metformin",
+    "brand": "Glycomet",
+    "packSize": "20 tablets",
+    "specialPrice": 38.7,
+    "price": 45.0,
+    "inStock": true,
+    "manufacturer": "USV Ltd",
+    "url": "https://www.apollopharmacy.in/search-medicine/Glycomet"
+  },
+  {
+    "productName": "Glycomet 1gm Tablet 10's",
+    "generic_name": "Metformin",
+    "brand": "Glycomet",
+    "packSize": "10 tablets",
+    "specialPrice": 41.2,
+    "price": 52.0,
+    "inStock": true,
+    "manufacturer": "USV Ltd",
+    "url": "https://www.apollopharmacy.in/search-medicine/Glycomet-1000"
+  },
+  {
+    "productName": "Basalog 100IU/ml Injection",
+    "generic_name": "Insulin Glargine",
+    "brand": "Basalog",
+    "packSize": "3ml vial",
+    "specialPrice": 612.0,
+    "price": 720.0,
+    "inStock": true,
+    "manufacturer": "Biocon",
+    "url": "https://www.apollopharmacy.in/search-medicine/Basalog"
+  },
+  {
+    "productName": "NovoMix 30 FlexPen",
+    "generic_name": "Insulin Aspart",
+    "brand": "NovoMix",
+    "packSize": "3ml pen",
+    "specialPrice": 745.0,
+    "price": 820.0,
+    "inStock": true,
+    "manufacturer": "Novo Nordisk",
+    "url": "https://www.apollopharmacy.in/search-medicine/NovoMix"
+  },
+  {
+    "productName": "Thyronorm 25mcg Tablet 120's",
+    "generic_name": "Levothyroxine",
+    "brand": "Thyronorm",
+    "packSize": "120 tablets",
+    "specialPrice": 178.0,
+    "price": 198.0,
+    "inStock": true,
+    "manufacturer": "Abbott",
+    "url": "https://www.apollopharmacy.in/search-medicine/Thyronorm 25"
+  },
+  {
+    "productName": "Thyronorm 50mcg Tablet 120's",
+    "generic_name": "Levothyroxine",
+    "brand": "Thyronorm",
+    "packSize": "120 tablets",
+    "specialPrice": 141.5,
+    "price": 188.0,
+    "inStock": true,
+    "manufacturer": "Abbott",
+    "url": "https://www.apollopharmacy.in/search-medicine/Thyronorm 50"
+  },
+  {
+    "productName": "Thyronorm 100mcg Tablet 120's",
+    "generic_name": "Levothyroxine",
+    "brand": "Thyronorm",
+    "packSize": "120 tablets",
+    "specialPrice": 168.0,
+    "price": 205.0,
+    "inStock": true,
+    "manufacturer": "Abbott",
+    "url": "https://www.apollopharmacy.in/search-medicine/Thyronorm 100"
+  },
+  {
+    "productName": "Amlong 5mg Tablet 10's",
+    "generic_name": "Amlodipine",
+    "brand": "Amlong",
+    "packSize": "10 tablets",
+    "specialPrice": 32.0,
+    "price": 40.0,
+    "inStock": true,
+    "manufacturer": "Micro Labs",
+    "url": "https://www.apollopharmacy.in/search-medicine/Amlong"
+  },
+  {
+    "productName": "Atorva 10mg Tablet 15's",
+    "generic_name": "Atorvastatin",
+    "brand": "Atorva",
+    "packSize": "15 tablets",
+    "specialPrice": 48.2,
+    "price": 60.0,
+    "inStock": true,
+    "manufacturer": "Zydus",
+    "url": "https://www.apollopharmacy.in/search-medicine/Atorva 10"
+  },
+  {
+    "productName": "Atorva 20mg Tablet 15's",
+    "generic_name": "Atorvastatin",
+    "brand": "Atorva",
+    "packSize": "15 tablets",
+    "specialPrice": 79.5,
+    "price": 99.0,
+    "inStock": false,
+    "manufacturer": "Zydus",
+    "url": "https://www.apollopharmacy.in/search-medicine/Atorva 20"
+  },
+  {
+    "productName": "Telma 40mg Tablet 15's",
+    "generic_name": "Telmisartan",
+    "brand": "Telma",
+    "packSize": "15 tablets",
+    "specialPrice": 72.0,
+    "price": 90.0,
+    "inStock": true,
+    "manufacturer": "Glenmark",
+    "url": "https://www.apollopharmacy.in/search-medicine/Telma 40"
+  },
+  {
+    "productName": "Telma 80mg Tablet 15's",
+    "generic_name": "Telmisartan",
+    "brand": "Telma",
+    "packSize": "15 tablets",
+    "specialPrice": 95.0,
+    "price": 120.0,
+    "inStock": true,
+    "manufacturer": "Glenmark",
+    "url": "https://www.apollopharmacy.in/search-medicine/Telma 80"
+  },
+  {
+    "productName": "Azithral 500mg Tablet 3's",
+    "generic_name": "Azithromycin",
+    "brand": "Azithral",
+    "packSize": "3 tablets",
+    "specialPrice": 71.5,
+    "price": 79.5,
+    "inStock": true,
+    "manufacturer": "Alembic",
+    "url": "https://www.apollopharmacy.in/search-medicine/Azithral"
+  },
+  {
+    "productName": "Mox 500mg Capsule 15's",
+    "generic_name": "Amoxicillin",
+    "brand": "Mox",
+    "packSize": "15 capsules",
+    "specialPrice": 82.0,
+    "price": 95.0,
+    "inStock": true,
+    "manufacturer": "Ranbaxy",
+    "url": "https://www.apollopharmacy.in/search-medicine/Mox 500"
+  },
+  {
+    "productName": "Augmentin 625 Duo Tablet 10's",
+    "generic_name": "Amoxicillin + Clavulanic Acid",
+    "brand": "Augmentin",
+    "packSize": "10 tablets",
+    "specialPrice": 198.0,
+    "price": 230.0,
+    "inStock": true,
+    "manufacturer": "GSK",
+    "url": "https://www.apollopharmacy.in/search-medicine/Augmentin 625"
+  },
+  {
+    "productName": "Volini Pain Relief Spray 60gm",
+    "generic_name": null,
+    "brand": "Volini",
+    "packSize": "60gm",
+    "specialPrice": 245.0,
+    "price": 280.0,
+    "inStock": true,
+    "manufacturer": "Sun Pharma",
+    "url": "https://www.apollopharmacy.in/search-medicine/Volini"
+  }
+]

@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #08110e;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: #e8f2ec;
+}
+
+body {
+  background-image:
+    radial-gradient(1200px 600px at 10% -10%, rgba(93, 255, 177, 0.07), transparent 55%),
+    radial-gradient(900px 500px at 110% 0%, rgba(126, 184, 255, 0.05), transparent 50%),
+    linear-gradient(rgba(28, 51, 44, 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(28, 51, 44, 0.35) 1px, transparent 1px);
+  background-size: auto, auto, 48px 48px, 48px 48px;
+  min-height: 100%;
+}
+
+::selection {
+  background: #5dffb1;
+  color: #08110e;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}

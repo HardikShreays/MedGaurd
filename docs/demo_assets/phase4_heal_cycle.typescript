@@ -1,0 +1,44 @@
+^D=== Phase 4 demo: break → detect → heal → re-verify ===
+1) ingest with --inject-anomaly (forces R2)
+1mg: 16 raw rows from /Users/hardik/medguard/backend/fixtures/1mg.json
+pharmeasy: 16 raw rows from /Users/hardik/medguard/backend/fixtures/pharmeasy.json
+netmeds: 16 raw rows from /Users/hardik/medguard/backend/fixtures/netmeds.json
+apollo: 16 raw rows from /Users/hardik/medguard/backend/fixtures/apollo.json
+run 38f4a944-f804-4b33-bd8d-5daa8dc59f24
+db /Users/hardik/medguard/backend/medguard.db
+64 records  matched 60 (94%)  unmatched 4
+guardian: 5 violations {'R2': 1, 'R5': 1, 'R4': 3} scores={'1mg': 82.0, 'pharmeasy': 85.0, 'netmeds': 85.0, 'apollo': 85.0} (injected anomaly)
+   run=38f4a944-f804-4b33-bd8d-5daa8dc59f24 R1/R2 high-sev=[{'rule_id': 'R2', 'pharmacy': '1mg', 'severity': 'high', 'detail': 'price ≤ 0: -1.0'}]
+2) self-heal (R1/R2 only — R4 needs a live collector change to clear)
+1mg: 16 raw rows from /Users/hardik/medguard/backend/fixtures/1mg.json
+run 8d66ea48-08eb-4bdf-887b-bd34f430b640
+db /Users/hardik/medguard/backend/medguard.db
+16 records  matched 15 (94%)  unmatched 1
+guardian: 0 violations {} scores={'1mg': 100.0, 'pharmeasy': 100.0, 'netmeds': 100.0, 'apollo': 100.0}
+   heals=[
+  {
+    "pharmacy": "1mg",
+    "outcome": "simulated",
+    "event_id": 1,
+    "collector_id": "fixture:1mg",
+    "reverify": {
+      "run_id": "8d66ea48-08eb-4bdf-887b-bd34f430b640",
+      "pharmacy": "1mg",
+      "rule_id": "R2",
+      "still": [],
+      "cleared": true
+    }
+  }
+]
+3) healing_events (latest): [
+  {
+    "id": 1,
+    "collector_id": "fixture:1mg",
+    "triggered_by_rule": "R2",
+    "timestamp": "2026-08-16T17:49:49.415117+00:00",
+    "selector_before": "broken:R2:price \u2264 0: -1.0",
+    "selector_after": "restored:1mg:guardian-triggered-reingest",
+    "outcome": "simulated"
+  }
+]
+4) re-verify cleared=True

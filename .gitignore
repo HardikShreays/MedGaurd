@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.next/
+*.tsbuildinfo
+*.db
+*.sqlite3
+docs/sample_output/*.json
+!docs/sample_output/.gitkeep
+.DS_Store
+node_modules
+dist
+build
+MedGuard_Implementation_Plan.md

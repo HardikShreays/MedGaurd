@@ -238,6 +238,11 @@ def ingest(
         + (" (injected anomaly)" if summary["injected_anomaly"] else "")
     )
 
+    from .alerts import check_alerts
+
+    al = check_alerts(run_id)
+    print(f"alerts: {al['fired']} fired delivered={al['delivered']} webhook={al['webhook']}")
+
     if self_heal:
         # lazy import avoids cycle with self_heal → ingest
         from .self_heal import run_self_heal

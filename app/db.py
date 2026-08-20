@@ -46,13 +46,15 @@ def init() -> None:
     with get_conn() as conn:
         conn.executescript(SCHEMA)
         n = conn.execute("SELECT COUNT(*) FROM medicines").fetchone()[0]
-        if n:
-            return
-        for m in MEDICINES:
-            conn.execute(
-                "INSERT INTO medicines (generic_name, brands, category) VALUES (?, ?, ?)",
-                (m["generic_name"], json.dumps(m["brands"]), m["category"]),
-            )
+        if not n:
+            for m in MEDICINES:
+                conn.execute(
+                    "INSERT INTO medicines (generic_name, brands, category) VALUES (?, ?, ?)",
+                    (m["generic_name"], json.dumps(m["brands"]), m["category"]),
+                )
+        from .alerts import seed_demo_watchlist
+
+        seed_demo_watchlist(conn)
 
 
 def load_medicines(conn) -> list[sqlite3.Row]:
